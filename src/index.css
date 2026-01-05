@@ -1,1 +1,23 @@
 @import "tailwindcss";
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+.custom-anime {
+  animation: 0.5s appear alternate;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
